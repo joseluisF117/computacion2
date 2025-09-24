@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <div id="cabecera">
+    <h1>Contacto</h1>
+  </div>
+
+  <!-- Menú de navegación -->
+  <ul class="menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="galeria.html">Galería</a></li>
+    <li><a href="acerca.html">Acerca de</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+
+  <!-- Sección de enlaces adicionales -->
+  <h3>Enlaces útiles</h3>
+  <ul>
+    <!-- Enlace a un lugar de la misma página -->
+    <li><a href="#formulario">Ir al formulario de contacto</a></li>
+
+    <!-- Enlace a un sitio externo (se abre en nueva ventana) -->
+    <li><a href="https://www.turismo.cdmx.gob.mx" target="_blank">Visita México</a></li>
+
+    <!-- Enlace a un documento PDF -->
+    <li><a href="docs/Itinerario_Destinos.pdf" download>Descargar guía turística</a></li>
+  </ul>
+
+  <!-- Formulario de contacto -->
+  <h2 id="formulario">Envíanos un mensaje</h2>
+  <form action="enviar.php" method="post">
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre" required><br><br>
+
+    <label for="correo">Correo:</label><br>
+    <input type="email" id="correo" name="correo" required><br><br>
+
+    <label for="mensaje">Mensaje:</label><br>
+    <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea><br><br>
+
+    <input type="submit" value="Enviar">
+  </form>
+
+  <!-- Audio incrustado (sin autoplay) -->
+  <h3>¡¡¡Este mensaje es para ti!!!</h3>
+  <audio controls>
+    <source src="audios/audio_fondo_contacto.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+</body>
+</html>

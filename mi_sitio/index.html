@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Sitio Web</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <!-- Encabezado -->
+  <div id="cabecera">
+    <h1>Bienvenido a Mi Sitio</h1>
+  </div>
+
+  <!-- Menú de navegación -->
+  <ul class="menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="galeria.html">Galería</a></li>
+    <li><a href="acerca.html">Acerca de</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+
+  <!-- Audio de fondo -->
+  <audio autoplay>
+    <source src="audios/audio_fondo_index.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Imagen con mapa -->
+  <h2>Mapa interactivo</h2>
+  <img src="imagenes/turismo_principal_mexico.jpg" usemap="#mapa1" width="400">
+  <map name="mapa1">
+    <area shape="rect" coords="10,10,150,150" href="galeria.html">
+    <area shape="circle" coords="250,200,50" href="acerca.html">
+    <area shape="poly" coords="200,300,250,350,150,350" href="contacto.html">
+  </map>
+
+  <!-- Contador de visitas -->
+  <h3 id="contador"></h3>
+</body>
+</html>
